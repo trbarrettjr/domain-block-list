@@ -10,7 +10,6 @@
 ||twimg.com^
 ||x.com^
 ||x.ai^
-||grok.com^
 ||run^
 ||tinyurl.com^$all
 ||buff.ly^$all
@@ -53,3 +52,17 @@
 ||viglink.com^
 ||sovrn.com^
 ||sovrn.co^
+
+! BNSF's spyware
+||walkme.com^$third-party,domain=bnsf.com
+||walkmeusercontent.com^$third-party,domain=bnsf.com
+
+
+! Jul 2, 2024 https://downdetector.com
+downdetector.com##.mr-lg-n3.mb-3.p-4.card
+
+! Jul 2, 2024 https://www.gamesradar.com
+www.gamesradar.com###article-comments
+
+||optimizely.com^$script
+||cdn.optimizely.com^$script
