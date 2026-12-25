@@ -54,8 +54,8 @@
 ||sovrn.co^
 
 ! BNSF's spyware
-||walkme.com^$third-party,domain=bnsf.com
-||walkmeusercontent.com^$third-party,domain=bnsf.com
+||walkme.com^$third-party
+||walkmeusercontent.com^$third-party
 
 
 ! Jul 2, 2024 https://downdetector.com
